@@ -26,7 +26,7 @@ there is no mock). CI starts a `redis` service container for this.
 
 ### Testing against multiple Rails versions
 
-`Appraisals` defines gemfiles for Rails 7.2 / 8.0 / 8.1 under `gemfiles/`. To run
+`Appraisals` defines gemfiles for Rails 8.1 under `gemfiles/`. To run
 the suite against a specific one, set `BUNDLE_GEMFILE` (as CI does):
 
 ```bash
