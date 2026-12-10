@@ -27,7 +27,7 @@ module RedisWebManager
 
     private
 
-    # rubocop:disable Style/IfUnlessModifier
+    # rubocop:disable-next Style/IfUnlessModifier
     def check_attrs # rubocop:disable Metrics/MethodLength
       unless redises.is_a?(::Hash)
         raise(ArgumentError, 'Invalid redises hash, use like that { test: Redis.new }')
@@ -46,7 +46,6 @@ module RedisWebManager
       valid = lifespan.to_i.positive?
       raise(ArgumentError, 'Invalid lifespan, value must be greater than 0') unless valid
     end
-    # rubocop:enable Style/IfUnlessModifier
 
   end
 end
